@@ -1,0 +1,34 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Generated data
+/data/
+/cache/
+/logs/
+/archive/
+/reports/
+
+# Reports and archives
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.tmp
+farm_radar_tree*.txt
+
+# IDE
+.idea/
+.vscode/
